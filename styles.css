@@ -1,0 +1,255 @@
+/* Google Fonts */
+@import url("https://fonts.googleapis.com/css2?family=League+Spartan:wght@400;500;700&display=swap");
+
+/* Reset */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --Very-Dark-Magenta: hsl(300, 43%, 22%);
+  --Soft-Pink: hsl(333, 80%, 67%);
+  --Dark-Grayish-Magenta: hsl(303, 10%, 53%);
+  --Light-Grayish-Magenta: hsl(300, 24%, 96%);
+  --White: hsl(0, 0%, 100%);
+}
+
+html {
+  font-size: 62.5%;
+}
+
+body {
+  font-family: "League Spartan", sans-serif;
+  font-size: 1.5rem;
+  font-weight: 400;
+  color: var(--Very-Dark-Magenta);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background-color: var(--White);
+  background-image:
+    url("assets/bg-pattern-top-mobile.svg"),
+    url("assets/bg-pattern-bottom-mobile.svg");
+  background-repeat: no-repeat;
+  background-position: top left, bottom right;
+}
+
+
+img {
+  width: 100%;
+  height: auto;
+}
+
+h1 {
+  font-size: 4.8rem;
+  font-weight: 700;
+  color: var(--Very-Dark-Magenta);
+}
+
+main {
+  width: 90%;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+/* Hero */
+
+.hero {
+  text-align: center;
+}
+
+.hero-title {
+  margin-bottom: 2rem;
+  font-size: 4.8rem;
+  font-weight: 700;
+  color: var(--Very-Dark-Magenta);
+}
+
+.hero-description {
+  font-size: 1.6rem;
+  font-weight: 400;
+  color: var(--Dark-Grayish-Magenta);
+  margin-bottom: 2rem;
+}
+
+/* Ratings */
+
+.rating {
+  background-color: var(--Light-Grayish-Magenta);
+  padding: 2rem;
+  border-radius: 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+.ratings-list {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.ratings-list > li:last-child {
+  margin-bottom: 2rem;
+}
+
+.rating-stars {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.rating-stars > img {
+  width: 17px;
+  height: 17px;
+}
+
+.rating p {
+  text-align: center;
+  font-weight: 700;
+  color: var(--Very-Dark-Magenta);
+}
+
+/* Testimonials */
+
+.testimonials {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.testimonial {
+  background-color: var(--Very-Dark-Magenta);
+  padding: 1rem;
+  border-radius: 1rem;
+  padding: 2rem;
+}
+
+.testimonial-header > img {
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  object-fit: cover;
+}
+
+.testimonial-header {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.testimonial-header > div {
+  display: flex;
+  flex-direction: column;
+}
+
+.testimonial-name {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--White);
+}
+
+.testimonial-verified {
+  font-size: 1.6rem;
+  font-weight: 400;
+  color: var(--Soft-Pink);
+}
+
+.testimonial-quote {
+  margin-top: 2rem;
+  font-size: 1.4rem;
+  color: var(--White);
+  line-height: 1.5;
+  width: 90%;
+}
+
+@media (min-width: 768px) {
+  .hero {
+    text-align: center;
+    width: 70%;
+    margin: 0 auto;
+  }
+}
+
+@media (min-width: 1024px) {
+  body {
+    background-image:
+      url("assets/bg-pattern-top-desktop.svg"),
+      url("assets/bg-pattern-bottom-desktop.svg");
+  }
+
+  .hero-desktop {
+    display: flex;
+    align-items: center;
+    padding: 2rem;
+  }
+
+  .hero {
+    flex: 2;
+    width: 100%;
+    margin: 0;
+    text-align: left;
+  }
+
+  .hero,
+  .ratings {
+    flex: 1;
+  }
+
+
+  .rating {
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 3rem;
+    padding: 1.8rem 3rem;
+    width: 44rem;
+    
+  }
+
+  .rating p {
+    text-align: left;
+    font-size: 1.6rem;
+  }
+
+  .rating-stars {
+    flex-shrink: 0;
+  }
+
+  .rating:nth-child(2) {
+    margin-left: 4rem;
+  }
+
+  .rating:nth-child(3) {
+    margin-left: 8rem;
+  }
+
+  .testimonials {
+    padding: 2rem;
+  }
+
+  .testimonials {
+    flex-direction: row;
+    justify-content: center;
+    gap: 2rem;
+  }
+
+  .testimonial {
+    width: 30rem;
+  }
+
+  .testimonial:nth-child(2) {
+    margin-top: 2rem;
+  }
+
+  .testimonial:nth-child(3) {
+    margin-top: 4rem;
+  }
+}
